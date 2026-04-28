@@ -1,0 +1,1 @@
+hiding unnecessasry details while showing only the essential features

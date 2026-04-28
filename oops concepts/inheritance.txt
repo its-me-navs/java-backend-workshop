@@ -1,0 +1,1 @@
+one class inheriting properties from another class
